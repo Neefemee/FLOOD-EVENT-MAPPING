@@ -1,5 +1,6 @@
 # FLOOD-EVENT-MAPPING
 Multi-temporal Sentinel-1 SAR imagery and terrain slope
+
 Multi-temporal Sentinel-1 SAR flood extent mapping comparing classical image processing, a pixel-wise Decision Tree baseline, and a modified LightUNet (with and without DEM-derived terrain slope) on the Kuro-Siwo dataset.
 
 Authors: Haniyeh Dousti · Favour Fatuase Oluwapelumi
